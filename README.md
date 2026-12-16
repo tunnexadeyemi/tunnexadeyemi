@@ -1,6 +1,6 @@
 <!-- Header Section -->
-<h1 align="center"><font face="Arial">Hi 👋, I'm AmoeTheAnalyst a.k.a <a href="https://tunnexadeyemi.github.io/AmoleTheAnalyst/">DataGuru</a></font></h1>
-<h3 align="center"><font face="Arial"><a href=" " target="_blank" rel="noreferrer](https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BNeGtd%2FndSVOd%2Bwh5VrXMuw%3D%3D)">Amole</a> # Hi, I'm Tunde (Amole O. Adeyemi) 👋
+<h1 align="center"><font face="Arial">Hi 👋, I'm AmoeleTheAnalyst a.k.a <a href="https://tunnexadeyemi.github.io/AmoleTheAnalyst/">DataGuru</a></font></h1>
+<h3 align="center"><font face="Arial"><a href=" " target="_blank" rel="noreferrer](https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3BNeGtd%2FndSVOd%2Bwh5VrXMuw%3D%3D)">Amole</a> # Hi, I'm Amole 👋
 **Data Analyst → Data Engineer | Public-sector & energy data**
 
 I turn messy public data into pipelines, dashboards, and decisions.
